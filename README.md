@@ -112,6 +112,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 <br />
 
+- [CamPaste](https://github.com/dll-create/campaste) - Zero-knowledge `AES-256-GCM` phone-camera-to-agent bridge and local stdio MCP server (`get_latest_phone_photo`) that auto-pastes 2048px whiteboard/device photos straight into Claude Code, Codex, and Cursor in ~0.3s.
 ## 📦 <a name="virtualization"></a>Sandbox & Virtualization
 
 > Secure sandbox environments for code execution and testing. Enables safe execution of code snippets and development workflows.
